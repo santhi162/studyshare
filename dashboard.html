@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Dashboard | StudyShare</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="app-body">
+        <aside class="sidebar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">S</span> Study<span>Share</span>
+            </a>
+            <div class="side-label">MENU</div>
+            <a class="side-link selected" href="dashboard.html">▦ &nbsp; Overview</a>
+            <a class="side-link" href="browse.html">⌕ &nbsp; Explore notes</a>
+            <a class="side-link" href="upload.html">＋ &nbsp; Upload material</a>
+            <a class="side-link" href="my-uploads.html">▤ &nbsp; My uploads</a>
+            <a class="side-link" href="bookmarks.html">♡ &nbsp; Bookmarks</a>
+            <div class="sidebar-bottom">
+                <a class="side-link" href="index.html">← &nbsp; Home</a>
+                <button class="side-link logout-button" onclick("logout())">↪ &nbsp; Log out</button>
+            </div>
+        </aside>
+        <main class="app-main">
+            <header class="app-topbar">
+                <button class="menu-toggle dark" onclick("toggleSidebar())">☰</button>
+                <div>
+                    <span class="muted small">STUDENT SPACE</span>
+                    <h2>Dashboard</h2>
+                </div>
+                <div class="user-chip">
+                    <span class="user-avatar" id("userInitial")>S</span>
+                    <span id("userName")>Student</span>
+                </div>
+            </header>

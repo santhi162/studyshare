@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Upload Material | StudyShare</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="app-body">
+        <aside class="sidebar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">S</span> Study<span>Share</span>
+            </a>
+            <div class="side-label">MENU</div>
+            <a class="side-link" href="dashboard.html">▦ &nbsp; Overview</a>
+            <a class="side-link" href="browse.html">⌕ &nbsp; Explore notes</a>
+            <a class="side-link selected" href="upload.html">＋ &nbsp; Upload material</a>
+            <a class="side-link" href="my-uploads.html">▤ &nbsp; My uploads</a>
+            <a class="side-link" href="bookmarks.html">♡ &nbsp; Bookmarks</a>
+            <div class="sidebar-bottom">
+                <a class="side-link" href="index.html">← &nbsp; Home</a>
+                <button class="side-link logout-button" onclick="logout()">↪ &nbsp; Log out</button>
+            </div>
+        </aside>
+        <main class="app-main">
+            <header class="app-topbar">
+                <button class="menu-toggle dark" onclick="toggleSidebar()">☰</button>
+                <div>
+                    <span class="muted small">CONTRIBUTE</span>
+                    <h2>Upload material</h2>
+                </div>
+            </header>
+            <div class="page-intro">
+                <h1>Share what <span>you know.</span></h1>
+                <p>Your notes could help another student understand a difficult topic.</p>
+            </div>
+            <form class="upload-form panel" id="uploadForm">
+                <div class="form-grid">
+                    <label>
+                        Material title
+                        <input id="materialTitle" placeholder("e.g. Data Structures - Unit 1 Notes") required>
+                    </label>
+                    <label>
+                        Subject
+                        <input id("materialSubject") placeholder("e.g. Data Structures") required>
+                    </label>
+                    <label>
+                        Branch
+                        <select id("materialBranch") required="">
+                            <option value="">Select branch</option>
+                            <option>CSE</option>
+                            <option>IT</option>
+                            <option>ECE</option>
+                            <option>EEE</option>
+                            <option>Mechanical</option>
+                            <option>Civil</option>
+                        </select>
+
+                    </label>
+                    <div class="upload-box">
+
+    <h2>Upload Study Material</h2>
+
+    <label>Document Title</label>
+    <input type="text" id="title"
+           placeholder="Enter document title">
+
+    <label>Select PDF or Image</label>
+    <input type="file" id="document"
+           accept=".pdf,.jpg,.jpeg,.png">
+
+    <button type="button" id="uploadBtn">
+        Upload Material
+    </button>
+
+    <p id="uploadMessage"></p>
+
+</div>
+                    <!-- Academic year -->
+                    <!-- Add your academic year dropdown here -->
+
+                    <!-- Semester -->
+                    <!-- Add your semester dropdown here -->
+
+                    <!-- Material type -->
+                    <!-- Add your material type dropdown here -->
+
+                </form>
+
+                <!-- Login link -->
+                <!-- Add your login link here -->
+
+            </section>
+
+        </main>
+
+        <!-- Scripts -->
+        <!-- Add your scripts here -->
+
+    </body>
+
+</html>

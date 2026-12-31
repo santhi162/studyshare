@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Student Login | StudyShare</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="auth-body">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">S</span> Study<span>Share</span>
+            </a>
+            <a class="back-link" href="index.html">← Back to home</a>
+        </header>
+        <main class="auth-wrap">
+            <section class="auth-card">
+                <div class="auth-icon">✦</div>
+                <div class="eyebrow">WELCOME BACK</div>
+                <h1>Good to see you.</h1>
+                <p class="muted">Log in to continue learning and sharing.</p>
+                <form id="loginForm">
+                    <label>
+                        Email address
+                        <input type="email" id="loginEmail" placeholder="you@example.com" required>
+                    </label>
+                    <label>
+                        Password
+                        <input type="password" id="loginPassword" placeholder="Enter your password" required minlength="6">
+                    </label>
+                    <div class="form-row between">
+                        <label class="check-label">
+                            <input type="checkbox" id="showLoginPassword"> Show password
+                        </label>
+                        <a href="#" id="forgotLink">Forgot password?</a>
+                    </div>
+                    <button class="btn btn-primary full" type="submit">Log in</button>
+                    <p class="form-message" id="loginMessage"></p>
+                </form>
+                <div class="auth-switch">
+                    New to StudyShare? <a href="signup.html">Create an account</a>
+                </div>
+                <div class="admin-shortcut">
+                    <a href="admin-login.html">Administrator? Sign in here →</a>
+                </div>
+            </section>
+        </main>
+        <script src="js/app.js"></script>
+    </body>
+</html>

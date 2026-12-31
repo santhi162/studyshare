@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Bookmarks | StudyShare</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="app-body">
+        <aside class="sidebar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">S</span> Study<span>Share</span>
+            </a>
+            <div class="side-label">MENU</div>
+            <a class="side-link" href="dashboard.html">▦ &nbsp; Overview</a>
+            <a class="side-link" href="browse.html">⌕ &nbsp; Explore notes</a>
+            <a class="side-link" href="upload.html">＋ &nbsp; Upload material</a>
+            <a class="side-link" href="my-uploads.html">▤ &nbsp; My uploads</a>
+            <a class="side-link selected" href="bookmarks.html">♡ &nbsp; Bookmarks</a>
+            <div class="sidebar-bottom">
+                <a class="side-link" href="index.html">← &nbsp; Home</a>
+                <button class="side-link logout-button" onclick="logout()">↪ &nbsp; Log out</button>
+            </div>
+        </aside>
+        <main class="app-main">
+            <header class="app-topbar">
+                <button class="menu-toggle dark" onclick="toggleSidebar()">☰</button>
+                <div>
+                    <span class="muted small">SAVED FOR LATER</span>
+                    <h2>Bookmarks</h2>
+                </div>
+            </header>
+            <div class="page-intro">
+                <h1>Your saved <span>resources.</span></h1>
+                <p>Keep useful study materials close at hand.</p>
+            </div>
+            <div id="bookmarkList" class="notes-grid"></div>
+        </main>
+        <script src="js/app.js"></script>
+    </body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Admin Login | StudyShare</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body class="auth-body">
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">S</span> Study<span>Share</span>
+            </a>
+            <a class="back-link" href="index.html">← Back to home</a>
+        </header>
+        <main class="auth-wrap">
+            <section class="auth-card">
+                <div class="auth-icon admin-icon">⚙</div>
+                <div class="eyebrow">ADMINISTRATOR PORTAL</div>
+                <h1>Admin sign in.</h1>
+                <p class="muted">This area is for authorized platform administrators.</p>
+                <form id="adminLoginForm">
+                    <label>Admin email
+                        <input type="email" id="adminEmail" placeholder="admin@yourcollege.edu" required>
+                    </label>
+                    <label>Password
+                        <input type="password" id="adminPassword" placeholder="Enter password" required>
+                    </label>
+                    <button class="btn btn-primary full" type="submit">Continue to admin panel</button>
+                    <p class="form-message" id="adminMessage"></p>
+                </form>
+                <div class="security-note">
+                    Admin access must be verified by Firebase and secure role rules. A separate page alone does not provide security.
+                </div>
+            </section>
+        </main>
+        <script src="js/app.js"></script>
+    </body>
+</html>
